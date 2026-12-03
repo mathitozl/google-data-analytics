@@ -74,4 +74,21 @@ Tudo o que muda nos dados fica registrado num **changelog**: o que foi feito, qu
 
 ## 🗄️ Consultas que fiz no BigQuery
 
-(em breve)
+**Tirar repetidos (DISTINCT)**
+```sql
+SELECT DISTINCT name
+FROM `bigquery-public-data.usa_names.usa_1910_current`
+LIMIT 10;
+```
+
+**Contar letras do nome (LENGTH)**
+```sql
+SELECT name, LENGTH(name) AS tamanho
+FROM `bigquery-public-data.usa_names.usa_1910_current`
+LIMIT 10;
+```
+
+**Tirar espaços sobrando (TRIM)**
+```sql
+SELECT TRIM('   São Paulo   ') AS nome_limpo;
+```
