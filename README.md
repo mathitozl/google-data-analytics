@@ -11,9 +11,8 @@
 
 ---
 
-## 🙋‍♂️ Sobre mim
+## 🙋‍♂️ Sobre o curso
 
-Venho do marketing digital e estou fazendo a transição para análise de dados. No marketing eu sempre estive perto de números, mas quase sempre olhando o painel pronto. Quis entender o que acontece antes disso: de onde vêm os dados, como limpar e como chegar numa resposta que dê para defender.
 
 Este repositório é onde eu registro esse caminho, inclusive o que me travou e como resolvi. Não é um portfólio pronto: ele vai crescer junto com oque eu aprendo.
 
