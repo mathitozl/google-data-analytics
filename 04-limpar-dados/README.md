@@ -92,3 +92,4 @@ LIMIT 10;
 ```sql
 SELECT TRIM('   São Paulo   ') AS nome_limpo;
 ```
+
